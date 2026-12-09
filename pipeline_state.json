@@ -1,11 +1,11 @@
 {
-  "run_count": 10,
+  "run_count": 11,
   "recent_settings": [
-    "doctor_exam_room",
     "courtroom",
     "airport_security",
     "office_interview",
-    "gym_weight_room"
+    "gym_weight_room",
+    "bank_vault"
   ],
   "published_history": []
 }
